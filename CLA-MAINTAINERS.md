@@ -1,5 +1,7 @@
 # Administer the organization CLA
 
+The [organization signing Gist](https://gist.github.com/Shirofune-Security/3b88eda8200e0dafd2d04bb980d7ab88) is linked to Yamato-Security. Keep **Share this Gist** off for the organization link.
+
 ## Verify and register an acceptance
 
 1. Verify the signer's authenticated account, rights holder, authority, affected GitHub accounts and earlier submissions. Retain the signing event, timestamp, full terms, immutable commit link, Gist revision and supporting documents in restricted storage. Use the CLA Assistant dashboard to view or privately export signed records. Do not commit the export.
@@ -31,3 +33,7 @@ Before acceptance, identify a public archive and an OSI-approved license for the
 Export the previous repository-specific signing records privately **before** changing any links. Link the organization to the organization agreement Gist in CLA Assistant, with an empty repository exclusion list. Grant the GitHub App access to the intended repositories. The organization link already shares signatures within the organization. A separate link on a repository takes precedence, so retire each older repository link after verifying organization inheritance on another repository. Confirm at least two distinct repository signing pages resolve to the same organization ID, Gist and revision. Test the status on a real signed contributor's next PR, including a private repository before relying on private enforcement.
 
 The hosted status and the existing GitHub Actions status `cla/required` are separate. Retain existing required checks during migration. To block merges on additional repositories, require the observed CLA status from the correct app through repository or organization rulesets. Confirm protection, app access, and delivery on a test PR. For a revised agreement, publish the new exact terms and request fresh acceptance. Preserve earlier Gist revisions, records and verified evidence.
+
+## Protect the registry
+
+Require pull requests and code-owner review for this repository’s default branch in GitHub settings. The CODEOWNERS file requests review of the registry, agreement and signing instructions. Code ownership alone does not block a direct push. Reviewers must verify evidence before approving a registry change.

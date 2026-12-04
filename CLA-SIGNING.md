@@ -7,7 +7,7 @@ Read [the agreement](CLA.md), especially sections 2 and 7. The two recipients ma
 ## How to sign
 
 1. Open the agreement on this repository's default branch. Press **Y** in GitHub to obtain its permanent commit link.
-2. When the organization signing form is active, open [Sign with GitHub](https://cla-assistant.io/Yamato-Security/yamato-security.github.io). Verify that the form says **Yamato Security Contributor License Agreement, version 2.0** and links to the same text. A past contributor may use this link without opening a PR.
+2. Open [Sign with GitHub](https://cla-assistant.io/Yamato-Security/yamato-security.github.io). Verify that the form says **Yamato Security Contributor License Agreement, version 2.0** and links to the same text. A past contributor may use this link without opening a PR.
 3. Sign from your own GitHub account. Supply your legal name, the rights holder, your authority, and the covered GitHub accounts. Keep identifying details out of public PRs. The hosting provider processes the form and authorized administrators can access signing records. See [CLA Assistant's privacy statement](https://gist.github.com/CLAassistant/3a73e4cd729c9d0a6e30#file-privacy-md).
 4. Where the separate `cla/required` check runs, a maintainer verifies the record once and registers the covered numeric account IDs. The same record then works in every participating repository for this version. Comment `/cla recheck` on an existing PR after registration.
 
