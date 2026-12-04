@@ -14,13 +14,11 @@ This summary explains the intent; the legal terms govern the agreement.
   these rights independently.
 - Accepted contributions remain freely available in source form under an open-source license. This promise includes contributions you submit directly to a private repository. Section 7 explains how their source can be made available separately.
 - The Recipients may also sell and sublicense those contributions in paid, proprietary products and services. They can keep independently developed additions private.
-
 - You agree not to assert moral rights, such as the right to be named as an
   author, against these uses, to the extent the law allows.
 - You must have permission from anyone who owns rights in the contribution,
   including your employer when applicable.
 - Each project's existing public releases retain their licenses. Third-party materials retain their own licenses. A grant from one contributor covers only rights they own or can license.
-
 - Japanese law governs this agreement, and disputes are assigned to the Kobe
   District Court as the exclusive court of first instance, subject to mandatory
   applicable law.
@@ -134,7 +132,7 @@ particular purpose, or non-infringement.
 
 Each Recipient commits to keeping the accepted version of Your Contributions publicly available in source form, free of charge, under an open-source license approved by the Open Source Initiative. This applies equally to accepted Contributions submitted directly to private Projects, including earlier Contributions covered by Your acceptance.
 
-For a community Project, the Recipients will make the accepted source available under its public open-source license in the Project or its public history or source archive. For a private Project, the Recipients will publish the accepted source separately under an identified OSI-approved license if the repository itself stays private. This commitment concerns the accepted Contribution. It does not require opening the rest of a private repository, independently authored proprietary features, or later proprietary changes. A later change to a community edition's license must use an OSI-approved license. Earlier public releases retain their published terms. Access to the accepted source will not be conditional on buying a product.
+For a community Project with an OSI-approved public license, the Recipients will make the accepted source available under that license in the Project or its public history or source archive. For other public Projects, the accepted source will also be available separately under an identified OSI-approved license. For a private Project, the Recipients will publish the accepted source separately under an identified OSI-approved license if the repository itself stays private. This commitment concerns the accepted Contribution. It does not require opening the rest of a private repository, independently authored proprietary features, or later proprietary changes. A later change to a community edition's license must use an OSI-approved license. Earlier public releases retain their published terms. Access to the accepted source will not be conditional on buying a product.
 
 The same Contributions may also be sold, sublicensed, and incorporated into closed-source products under section 2. Each Recipient must require a successor or assignee that takes over its rights and position under this agreement to honor the public-source commitment. Commercial customers have no obligation under this CLA to publish their own proprietary code.
 
