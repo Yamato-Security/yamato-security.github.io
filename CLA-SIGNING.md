@@ -1,18 +1,38 @@
 # Sign the Yamato Security Contributor License Agreement
 
-One signature per rights holder covers eligible past and future contributions across Yamato-Security projects, including private repositories. If you later contribute on behalf of a different employer or rights holder, arrange acceptance for that holder. A previous project-specific signature remains valid for its original scope.
+The [Yamato Security Contributor License Agreement, version 2.0](CLA.md) covers every project in the Yamato-Security GitHub organization, including private repositories. Read it before signing, especially sections 2, 5 and 7. The two Recipients may sell contributions in closed-source products, and they commit to publishing accepted contributions as free, open-source code, even when you contribute directly to a private project. Tell a maintainer before submitting anything you cannot authorize for publication.
 
-Read [the agreement](CLA.md), especially sections 2 and 7. The two recipients may sell contributions in closed-source products. They also commit to publishing the accepted contribution as free, open-source code, even when you contribute directly to a private project. Tell a maintainer before submitting anything you cannot authorize for publication.
+## Sign with CLA Assistant
 
-## How to sign
+1. Open [CLA Assistant](https://cla-assistant.io/Yamato-Security/yamato-security.github.io) and sign in with the GitHub account you commit with. The signing link that the CLA Assistant bot posts on a pull request in any organization repository leads to the same agreement.
+2. Check that the page shows version 2.0 of the agreement. Its link leads to the [permanent copy](https://github.com/Yamato-Security/yamato-security.github.io/blob/468e7435ba6446d211feaacb2885efc12c8b69ae/CLA.md) of the text, which is the same as [CLA.md](CLA.md).
+3. Fill in the form:
+   - **Your full legal name.**
+   - **Legal name of the rights holder:** your own name if you own the rights in your contributions, or the name of the legal entity you sign for as its authorized representative.
+   - **Capacity and authority to sign:** `self` if you sign for yourself. For an entity, your role and the authority you have to sign for it.
+   - **GitHub accounts covered by this signature:** your GitHub username. For an entity, the usernames whose contributions you are authorized to cover.
+4. Tick the acceptance box and submit the form.
 
-1. Open the agreement on this repository's default branch. Press **Y** in GitHub to obtain its permanent commit link.
-2. Open [Sign with GitHub](https://cla-assistant.io/Yamato-Security/yamato-security.github.io). Verify that the form says **Yamato Security Contributor License Agreement, version 2.0** and links to the same text. A past contributor may use this link without opening a PR.
-3. Sign from your own GitHub account. Supply your legal name, the rights holder, your authority, and the covered GitHub accounts. Keep identifying details out of public PRs. The hosting provider processes the form and authorized administrators can access signing records. See [CLA Assistant's privacy statement](https://gist.github.com/CLAassistant/3a73e4cd729c9d0a6e30#file-privacy-md).
-4. Where the separate `cla/required` check runs, a maintainer verifies the record once and registers the covered numeric account IDs. The same record then works in every participating repository for this version. Comment `/cla recheck` on an existing PR after registration.
+Submitting the form signs the statement shown above the agreement:
 
-If the form is unavailable or you prefer another channel, send the statement below to a maintainer privately and arrange verification. You can also post it from your authenticated GitHub account in a PR if you are comfortable making those details public.
+> I have read this version and accept it for the rights holder identified below, for myself or as its authorized representative. I intend this submission as my electronic signature. My acceptance covers eligible past and future contributions across the current and future public and private projects of the Yamato-Security GitHub organization. I understand the grants to Zachary Mathis and Shirofune Security Co., Ltd., including sale and proprietary licensing, and the promise to publish the accepted contribution in source form even for a direct submission to a private repository. I confirm my authority as described in section 5.
 
-> I have read the Yamato Security Contributor License Agreement, version 2.0, at [full commit permalink]. I accept it for [rights holder] as [myself / authorized representative and role], and intend this acceptance as my electronic signature. It covers the rights holder's past and future contributions within section 1 across current and future Yamato-Security projects, including private repositories. I understand the commercial and proprietary licensing grant and the public-source commitment in section 7. My full legal name is [name]. The GitHub accounts covered are [accounts].
+One signature per rights holder covers its eligible past and future contributions to all organization projects for this version. You can sign before opening a pull request, and past contributors can sign without opening one. If you later contribute for a different employer or rights holder, sign again for that holder.
 
-If another person or your employer owns relevant rights, follow section 5. Supply supporting authorizations and disclosures privately. A maintainer records verified coverage in the [organization registry](cla-signatures.json).
+## Pull requests
+
+CLA Assistant comments on each pull request and sets the `license/cla` status. The status passes once every commit author has signed. CLA Assistant matches commits to GitHub accounts by email address. If the comment lists an author as not being a GitHub user, add the commit's email address to that author's GitHub account. If you signed after the comment was posted, use its recheck link.
+
+## Privacy
+
+What you enter in the form goes to CLA Assistant, not into the pull request, and the organization's administrators can see it. Keep these details out of public issues and pull requests. See [CLA Assistant's privacy statement](https://gist.github.com/CLAassistant/3a73e4cd729c9d0a6e30#file-privacy-md).
+
+## Signing for someone else, or without CLA Assistant
+
+If an employer, client or another person owns rights in your contribution, follow section 5. A person authorized to sign for that rights holder can sign with CLA Assistant as its representative. Give supporting authorizations and consents to a maintainer privately.
+
+If you cannot use CLA Assistant, contact a maintainer before you submit. A maintainer can arrange a separate written acceptance of the same agreement version, as section 8 allows.
+
+## Earlier signatures
+
+Acceptances of a project's earlier, repository-specific agreement remain valid for the version signed and its original scope. Version 2.0 needs a new signature.
